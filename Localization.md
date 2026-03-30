@@ -2,10 +2,6 @@
 
 Lookfar’s localization system is designed to separate **data sets** from **ui elements**. This makes translations cleaner, easier to maintain, and much more flexible for languages that do not map neatly to English word order.
 
----
-
-## Where Localized Content Lives
-
 When localizing Lookfar, you will work with **two different files**:
 
 - `data/i18n/<your-language>.json`

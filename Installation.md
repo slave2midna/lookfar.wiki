@@ -10,7 +10,7 @@ Installing **Lookfar GM Assistant** works the same way as any other Foundry VTT 
 
 From here, you can install a module in one of two ways:
 
-### Option 1: Install with a Manifest URL
+### Option 1: Manifest URL
 
 If the module is distributed by manifest link instead:
 

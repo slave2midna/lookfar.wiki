@@ -70,14 +70,9 @@ Or even:
 
 `"Weapon": "{type} {element} {quality}"`
 
-That is completely valid, as long as the placeholder names stay exactly the same.
-
 Lookfar automatically cleans up extra spaces after assembling the name, so shorter or reordered patterns are safe.
 
-Many of the placeholders used in `NamePatterns` pull their values from `data/i18n/<your-language>.json`.
-
-Common sources include:
-
+Many of the placeholders used in `NamePatterns` pull their values from `data/i18n/<your-language>.json`. Such as:
 - `type` from `equipment`
 - `quality` from `qualities`
 - `detail`, `origin`, `nature`, and `taste` from `keywords`
@@ -88,11 +83,11 @@ This means the final generated result depends on both files working together:
 - `data/i18n` supplies the translated word pieces
 - `lang` decides how those pieces are assembled into readable names
 
-**Important Rule: Do Not Change IDs or Placeholder Names**
+**Do Not Change IDs or Placeholder Names**
 
 You may translate visible text, but do **not** change the internal IDs or placeholder tokens used by the code.
 
-These are used for code lookups and data matching. Changing them will break localization loading or generated output.
+These are used for code lookups and data matching. Changing them will break localization loading or the generated output.
 
 When localizing Lookfar using `NamePatterns`, prioritize **natural grammar and readable results** over word-for-word matching with English.
 

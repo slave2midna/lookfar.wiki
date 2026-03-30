@@ -1,4 +1,4 @@
-The **Travel Check** is Lookfar’s travel event tool for quickly determining whether a journey produces a **danger**, **discovery**, or **no incident**. It is designed to be fast during play: choose a threat level, set a few travel modifiers, roll, and then either keep the result or reroll it before posting the final result to chat.
+The **Travel Check** is Lookfar’s travel event tool for quickly determining whether a journey produces a **danger**, **discovery**, or **no incident**, as outlined in The Fabula Ultimate Core rules (Pg. ??). It is designed to be fast during play: choose a threat level, set a few travel modifiers, roll, and then either keep the result or reroll it before posting the final result to chat.
 
 Players and GMs can find it in the **Project FU system toolbar** as one of Lookfar’s tool buttons. Use the **hiking icon** to open the Travel Check dialog.
 

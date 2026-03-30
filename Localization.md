@@ -33,11 +33,6 @@ This includes things like:
 - Summary text
 - `NamePatterns` used to assemble generated item names
 
-In short:
-
-- Use `data/i18n` for the **words and localized data**
-- Use `lang` for the **interface text and formatting rules**
-
 ---
 
 ## NamePatterns

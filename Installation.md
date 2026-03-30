@@ -15,7 +15,7 @@ From here, you can install a module in one of two ways:
 If the module is distributed by manifest link instead:
 
 1. Open the **Install Module** window.
-2. Paste the `https://github.com/slave2midna/lookfar/releases/latest/download/module.json` URL into the **Manifest URL** field.
+2. Paste `https://github.com/slave2midna/lookfar/releases/latest/download/module.json` into the **Manifest URL** field.
 3. Click **Install**.
 
 ### Option 2: Manual Installation

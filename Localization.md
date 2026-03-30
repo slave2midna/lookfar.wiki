@@ -13,8 +13,7 @@ These two files serve different purposes.
 
 ## Where Localized Content Lives
 
-#### `data/i18n/<your-language>.json`
-This file contains **localized data** used by generated content.
+**`data/i18n/<your-language>.json`** contains **localized data** used by generated content.
 
 This includes things like:
 
@@ -27,8 +26,7 @@ This includes things like:
 
 This file is used when the module needs localized words to build treasure names, quality labels, keyword prompts, and similar generated output.
 
-#### `lang/<your-language>.json`
-This file contains **UI strings and formatting patterns**.
+**`lang/<your-language>.json`** contains **UI strings and formatting patterns**.
 
 This includes things like:
 

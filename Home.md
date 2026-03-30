@@ -80,7 +80,6 @@ This wiki is focused on the features that are currently active and available in 
 Use the pages below to learn more about each part of the module:
 
 - [[Installation]]
-- [[Quick Start]]
 - [[Settings]]
 - [[Travel Check]]
 - [[Treasure Roll]]

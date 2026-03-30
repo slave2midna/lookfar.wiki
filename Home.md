@@ -4,6 +4,20 @@
 
 ---
 
+## Wiki Navigation
+
+Use the pages below to learn more about each part of the module:
+
+- [[Installation]]
+- [[Settings]]
+- [[Travel Check]]
+- [[Treasure Roll]]
+- [[Item Forge]]
+- [[Localization]]
+- [[Troubleshooting]]
+
+---
+
 ## What the Module Includes
 
 Currently, as of version 2.0 - Lookfar includes three primary tools:
@@ -54,26 +68,6 @@ Much of the module’s content is loaded from structured data and localization f
 - Expand or maintain content over time
 
 If you plan to localize or customize Lookfar, see the **Localization** page.
-
----
-
-## Notes
-
-This wiki is focused on the features that are currently active and available in the module. If future tools are added or enabled later, they should be documented in their own pages once they are ready for users.
-
----
-
-## Wiki Navigation
-
-Use the pages below to learn more about each part of the module:
-
-- [[Installation]]
-- [[Settings]]
-- [[Travel Check]]
-- [[Treasure Roll]]
-- [[Item Forge]]
-- [[Localization]]
-- [[Troubleshooting]]
 
 ---
 

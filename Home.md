@@ -19,18 +19,6 @@ An item creation tool for building equipment, allowing you to add qualities, and
 
 ---
 
-## Key Features
-
-- Fast-access GM tools integrated into the Project FU interface
-- Travel outcome generation for discoveries and dangers
-- Treasure generation for rewards, loot, and resources
-- Item crafting and forging workflows
-- Configurable world settings for visibility and behavior
-- Support for custom roll tables
-- Localization-friendly, data-driven content structure
-
----
-
 ## Who Can Use It
 
 Access to Lookfar’s tools depends on the feature and your world settings.

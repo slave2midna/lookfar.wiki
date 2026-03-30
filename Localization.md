@@ -153,7 +153,7 @@ Example:
 ```
 Equipment names are used when generating equipment item names using `{type}` which can be re-ordered using name patterns.
 
-## Quality
+## Qualities
 
 Qualities are localized by **group** and **id**, and can use different displayed names depending on item type.
 
@@ -266,7 +266,7 @@ This could generate names such as:
 
 The exact word order does not need to match English. You can reorder the placeholders in `NamePatterns` so the final ingredient names read naturally in your language.
 
-## Flexible Keyword Arrays
+## Keywords
 
 Keywords are now stored in the new `data/i18n/<lang>.json` and **arrays** instead of forcing a strict one-to-one English translation. This was also applied to Discovery effects, sources, and other generated word pools.
 

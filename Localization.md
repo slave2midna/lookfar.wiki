@@ -1,8 +1,8 @@
 # Localization
 
-Lookfar’s localization system is designed to separate **mechanics** from **language**. This makes translations cleaner, easier to maintain, and much more flexible for languages that do not map neatly to English word order.
+Lookfar’s localization system is designed to separate **data sets** from **ui elements**. This makes translations cleaner, easier to maintain, and much more flexible for languages that do not map neatly to English word order.
 
-When localizing Lookfar, you will usually work in **two different files**:
+When localizing Lookfar, you will work with **two different files**:
 
 - `data/i18n/<your-language>.json`
 - `lang/<your-language>.json`
@@ -13,7 +13,7 @@ These two files serve different purposes.
 
 ## Where Localized Content Lives
 
-### `data/i18n/<your-language>.json`
+#### `data/i18n/<your-language>.json`
 This file contains **localized data** used by generated content.
 
 This includes things like:
@@ -27,7 +27,7 @@ This includes things like:
 
 This file is used when the module needs localized words to build treasure names, quality labels, keyword prompts, and similar generated output.
 
-### `lang/<your-language>.json`
+#### `lang/<your-language>.json`
 This file contains **UI strings and formatting patterns**.
 
 This includes things like:
@@ -46,13 +46,11 @@ In short:
 
 ---
 
-## Mechanics vs. Language
+## Data Organization
 
-Lookfar now treats files like `equipment.json` and `qualities.json` as **mechanical data files**.
+Lookfar now handles raw rule values the code needs in the `equipment.json` and `qualities.json`. Additional data added to the module, will be found here - and will not need to be localized.
 
-That means they store the IDs and raw rule values the code needs, while translated text is expected to live in the localization files. The loader reads localized equipment names, qualities, keywords, and related generated data from `data/i18n/<lang>.json`.
-
-This is important because it means translators are no longer expected to edit mechanic files just to translate visible text.
+Our dataLoader.js now reads localized equipment names, qualities, keywords, and related generated data from `data/i18n/<lang>.json`. This is so translators are no longer expected to edit mechanic files that aren't hard-coded into the scripts themselves, and can focus strictly on visible text.
 
 ---
 

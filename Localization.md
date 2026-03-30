@@ -1,4 +1,4 @@
-# Localization
+# Where Localized Content Lives
 
 Lookfar’s localization system is designed to separate **data sets** from **ui elements**. This makes translations cleaner, easier to maintain, and much more flexible for languages that do not map neatly to English word order.
 

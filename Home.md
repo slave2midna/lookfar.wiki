@@ -74,7 +74,3 @@ If you plan to localize or customize Lookfar, see the **Localization** page.
 ## Support
 
 If something is not behaving as expected check the **Troubleshooting** page first. If the issue continues, gather any relevant error messages, screenshots, or reproduction steps before opening a GitHub issue.
-
----
-
-Welcome to **Lookfar GM Assistant** — and may your travel rolls be merciful, your treasure generous, and your players only *slightly* suspicious of your dice.

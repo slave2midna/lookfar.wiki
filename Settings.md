@@ -1,6 +1,4 @@
-# Settings
-
-Lookfar GM Assistant uses several **world settings** to control how its tools behave. These settings are found in Foundry’s module configuration and affect travel, treasure, item forging, and some future or reserved tool behavior.
+Lookfar GM Assistant uses several **world settings** to control how its tools behave. These settings are found in Foundry’s module configuration and affect travel, treasure, item forging with some future or reserved tool behavior.
 
 ---
 
@@ -36,9 +34,7 @@ Controls how **Item Forge** is exposed to players.
 
 ## Enable Keywords
 
-Controls whether **keyword prompts** are included in Travel Check results.
-
-When enabled, Lookfar can display randomized localized keywords such as terrain or trait prompts during travel result generation.
+Controls whether **keyword prompts** are included in Travel Check results. When enabled, Lookfar will display randomized localized keywords such as terrain or trait prompts during travel result generation. These can be used to help construct the narrative for the result.
 
 **Default:** `false`  
 **Reload Required:** No
@@ -47,9 +43,7 @@ When enabled, Lookfar can display randomized localized keywords such as terrain 
 
 ## Use Variant Travel Rules
 
-Controls whether Lookfar uses the **variant travel rules** instead of the standard Travel Check rules.
-
-When enabled, Travel Check uses the alternate rule logic defined by the module instead of the default outcome behavior.
+Controls whether Lookfar uses the **variant travel rules** instead of the standard Travel Check rules. When enabled, Travel Check uses the alternate rule logic defined by the module instead of the default outcome behavior. Discoveries and Dangers will yield a "Major" or "Minor" result, with Minor results removing the mechanical advantage or disadvantage and Major results including them.
 
 **Default:** `false`  
 **Reload Required:** No
@@ -58,9 +52,7 @@ When enabled, Travel Check uses the alternate rule logic defined by the module i
 
 ## Use Variant Damage Rules
 
-Controls whether Lookfar uses the **variant damage rules** for generated items and related treasure logic.
-
-This affects how certain generated bonuses and value-based item outcomes are calculated.
+Controls whether Lookfar uses the **variant damage rules** for generated items and related treasure logic. This affects how certain generated bonuses and value-based item outcomes are calculated, as per the variant damage rules in the playtest material.
 
 **Default:** `false`  
 **Reload Required:** No
@@ -69,9 +61,7 @@ This affects how certain generated bonuses and value-based item outcomes are cal
 
 ## Discovery Effect Roll Table
 
-Lets you override the built-in discovery effect pool with a **custom RollTable**.
-
-If set to `default`, Lookfar uses its built-in localized discovery effects instead.
+Lets you override the built-in discovery effect pool with a **custom RollTable**. If set to `default`, Lookfar uses its built-in localized discovery effects instead.
 
 **Default:** `default`  
 **Reload Required:** No
@@ -80,9 +70,7 @@ If set to `default`, Lookfar uses its built-in localized discovery effects inste
 
 ## Discovery Source Roll Table
 
-Lets you override the built-in discovery source pool with a **custom RollTable**.
-
-If set to `default`, Lookfar uses its built-in localized discovery sources instead.
+Lets you override the built-in discovery source pool with a **custom RollTable**. If set to `default`, Lookfar uses its built-in localized discovery sources instead.
 
 **Default:** `default`  
 **Reload Required:** No
@@ -91,9 +79,7 @@ If set to `default`, Lookfar uses its built-in localized discovery sources inste
 
 ## Danger Effect Roll Table
 
-Lets you override the built-in danger effect pool with a **custom RollTable**.
-
-If set to `default`, Lookfar uses its built-in localized danger effects instead.
+Lets you override the built-in danger effect pool with a **custom RollTable**. If set to `default`, Lookfar uses its built-in localized danger effects instead.
 
 **Default:** `default`  
 **Reload Required:** No
@@ -102,9 +88,7 @@ If set to `default`, Lookfar uses its built-in localized danger effects instead.
 
 ## Danger Source Roll Table
 
-Lets you override the built-in danger source pool with a **custom RollTable**.
-
-If set to `default`, Lookfar uses its built-in localized danger sources instead.
+Lets you override the built-in danger source pool with a **custom RollTable**. If set to `default`, Lookfar uses its built-in localized danger sources instead.
 
 **Default:** `default`  
 **Reload Required:** No
@@ -113,42 +97,7 @@ If set to `default`, Lookfar uses its built-in localized danger sources instead.
 
 ## Custom Treasure Roll Table
 
-Lets you choose a **custom RollTable** for treasure generation.
-
-If set to `default`, Lookfar uses its normal built-in treasure generation behavior instead of a custom table override.
+Lets you choose a **custom RollTable** for treasure generation. If set to `default`, Lookfar uses its normal built-in treasure generation behavior instead of a custom table override.
 
 **Default:** `default`  
 **Reload Required:** No
-
----
-
-## Monster Compendium
-
-Selects which **Actor compendium** Lookfar should use for the **Conflict Builder** monster source.
-
-This setting only lists compendiums that contain `Actor` documents.
-
-If no Actor compendiums exist, the setting shows a placeholder entry instead.
-
-**Default:** first available Actor compendium  
-**Reload Required:** Yes
-
----
-
-## Battle Scene Name
-
-Selects which **Scene** Lookfar should use as the **Battle Scene** for Conflict Builder behavior.
-
-If no scenes exist in the world, the setting shows a placeholder entry instead.
-
-**Default:** first available scene  
-**Reload Required:** Yes
-
----
-
-## Notes
-
-- Roll table settings are populated dynamically from the world’s existing RollTables.
-- If RollTables are created, renamed, or deleted, Lookfar refreshes those choices automatically in the settings UI.
-- The **Monster Compendium** and **Battle Scene Name** settings are populated from the world’s currently available Actor compendiums and scenes.
-- Some settings are currently tied to systems or tools that may be reserved for future or not-yet-enabled features, such as **Conflict Builder**.

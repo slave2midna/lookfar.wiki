@@ -1,5 +1,3 @@
-# Installation
-
 Installing **Lookfar GM Assistant** works the same way as any other Foundry VTT module, and doesn't require any dependencies, but at the current moment is not available in the Foundry Module Browser.
 
 ## Traditional Foundry Installation

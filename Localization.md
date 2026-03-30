@@ -52,56 +52,6 @@ Our dataLoader.js now reads localized equipment names, qualities, keywords, and 
 
 ---
 
-## Equipment Names
-
-Equipment names are localized by **type** and **id**.
-
-Example:
-
-```json
-{
-  "equipment": {
-    "weapon": {
-      "staff": "Staff",
-      "tome": "Tome"
-    },
-    "armor": {
-      "silk-shirt": "Shirt"
-    }
-  }
-}
-```
-Equipment names are used when generating equipment item names using `{type}` which can be re-ordered using name patterns.
-
-## Quality Names
-
-Qualities are localized by **group** and **id**, and can use different displayed names depending on item type.
-
-Example:
-
-```json
-{
-  "qualities": {
-    "basic": {
-      "anti-slow": {
-        "Weapon": "Thin",
-        "Armor": "Light",
-        "Shield": "Zephyrite",
-        "Accessory": "Swift",
-        "Description": "Grants immunity to the slow status."
-      }
-    }
-  }
-}
-```
-Quality display names are primarily **flavor text**. This means they do not need to preserve the exact English word if a different phrasing works better in your language. You may choose to use the same displayed name for every item type, give each item type its own unique flavor name, or rename qualities so they sound more natural or meaningful in translation.
-
-For example, if a flavor word like `Bloodstone` or `Mythril` does not read well in your language, you are free to replace it with a different localized name that better matches the tone and feel of the item.
-
-What matters most is that the final item name feels good to read.
-
-The names here are stored in `{quality}` for the purposes of generated item names and can be re-ordered using Name Patterns!
-
 ## NamePatterns
 
 `NamePatterns` are the templates used to build generated item names.
@@ -181,6 +131,140 @@ another language might read more naturally as:
 The mechanic is the same. Only the grammar changes.
 
 That is exactly what this system is built to support.
+
+## Equipment
+
+Equipment names are localized by **type** and **id**.
+
+Example:
+
+```json
+{
+  "equipment": {
+    "weapon": {
+      "staff": "Staff",
+      "tome": "Tome"
+    },
+    "armor": {
+      "silk-shirt": "Shirt"
+    }
+  }
+}
+```
+Equipment names are used when generating equipment item names using `{type}` which can be re-ordered using name patterns.
+
+## Quality
+
+Qualities are localized by **group** and **id**, and can use different displayed names depending on item type.
+
+Example:
+
+```json
+{
+  "qualities": {
+    "basic": {
+      "anti-slow": {
+        "Weapon": "Thin",
+        "Armor": "Light",
+        "Shield": "Zephyrite",
+        "Accessory": "Swift",
+        "Description": "Grants immunity to the slow status."
+      }
+    }
+  }
+}
+```
+Quality display names are primarily **flavor text**. This means they do not need to preserve the exact English word if a different phrasing works better in your language. You may choose to use the same displayed name for every item type, give each item type its own unique flavor name, or rename qualities so they sound more natural or meaningful in translation.
+
+For example, if a flavor word like `Bloodstone` or `Mythril` does not read well in your language, you are free to replace it with a different localized name that better matches the tone and feel of the item.
+
+What matters most is that the final item name feels good to read.
+
+The names here are stored in `{quality}` for the purposes of generated item names and can be re-ordered using Name Patterns!
+
+## Materials
+
+Materials are usually generated from localized keyword pools rather than translated as one fixed item name.
+
+A material name is built from:
+
+- `detail`
+- `origin`
+- `nature`
+
+These values are typically stored in `data/i18n/<your-language>.json`, and then assembled using the `Material` entry in `NamePatterns`.
+
+Example:
+
+```json
+{
+  "keywords": {
+    "detail": ["Rough", "Polished", "Ancient"],
+    "origin": ["Glacial", "Aerial", "Mechanical"],
+    "nature": ["Ore", "Crystal", "Wood"]
+  }
+}
+```
+
+With a `NamePatterns` entry like:
+
+```json
+{
+  "NamePatterns": {
+    "Material": "{detail} {origin} {nature}"
+  }
+}
+```
+
+This could generate names such as:
+
+- `Rough Glacial Ore`
+- `Polished Aerial Crystal`
+- `Ancient Mechanical Wood`
+
+The exact word order does not need to match English. You can reorder the placeholders in `NamePatterns` so the final material names read naturally in your language.
+
+## Ingredients
+
+Ingredients are usually generated from localized keyword pools rather than translated as one fixed item name.
+
+An ingredient name is built from:
+
+- `taste`
+- `origin`
+- `nature`
+
+These values are typically stored in `data/i18n/<your-language>.json`, and then assembled using the `Ingredient` entry in `NamePatterns`.
+
+Example:
+
+```json
+{
+  "keywords": {
+    "taste": ["Sugary", "Bitter", "Savory"],
+    "origin": ["Striped", "Mountain", "Deepsea"],
+    "nature": ["Meat", "Herb", "Fruit"]
+  }
+}
+```
+
+With an `NamePatterns` entry like:
+
+```json
+{
+  "NamePatterns": {
+    "Ingredient": "{taste} {origin} {nature}"
+  }
+}
+```
+
+This could generate names such as:
+
+- `Sugary Striped Meat`
+- `Bitter Mountain Herb`
+- `Savory Deepsea Fruit`
+
+The exact word order does not need to match English. You can reorder the placeholders in `NamePatterns` so the final ingredient names read naturally in your language.
 
 ## Flexible Keyword Arrays
 

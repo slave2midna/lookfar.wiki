@@ -29,18 +29,6 @@ A treasure generation tool for producing loot such as currency, equipment, mater
 ### Item Forge
 An item creation tool for building equipment, allowing you to add qualities, and use materials to support the craft. It supports multiple access modes depending on how much control the GM wants to allow players.
 
----
-
-## Who Can Use It
-
-Access to Lookfar’s tools depends on the feature and your world settings.
-
-- **Travel Check** is available as a standard utility tool for both GMs and Players, with options on restricting results.
-- **Treasure Roll** is intended for **GM use** exclusively, but items created can be given to the players as needed.
-- **Item Forge** can be configured for different access levels, including: Public, or GM Only. Depending on the selected mode, players may have access to the full forge, a limited materials interface, or no forge access at all.
-
----
-
 ## Quick Start
 
 After installing and enabling the module:
@@ -51,11 +39,11 @@ After installing and enabling the module:
 4. Optionally assign custom roll tables for travel and treasure features
 5. Open the tools from the Project FU controls in Foundry
 
-If you are starting fresh, the best next step is to review the **Settings** page in this wiki.
+If you are starting fresh, the best next step is to review the [[Settings]] page in this wiki.
 
 ---
 
-## Data and Localization
+## Localization
 
 Lookfar is built to be data-driven and localization-friendly.
 
@@ -65,10 +53,10 @@ Much of the module’s content is loaded from structured data and localization f
 - Adjust data without rewriting core logic
 - Expand or maintain content over time
 
-If you plan to localize or customize Lookfar, see the **Localization** page.
+If you plan to localize or customize Lookfar, see the [[Localization]] page.
 
 ---
 
 ## Support
 
-If something is not behaving as expected check the **Troubleshooting** page first. If the issue continues, gather any relevant error messages, screenshots, or reproduction steps before opening a GitHub issue.
+If something is not behaving as expected check the [[Troubleshooting]] page first. If the issue continues, gather any relevant error messages, screenshots, or reproduction steps before opening a GitHub issue.

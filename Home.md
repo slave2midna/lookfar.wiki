@@ -1,10 +1,8 @@
-# Lookfar GM Assistant
-
 **Lookfar GM Assistant** is a utility module for the Fabula Ultima TTRPG and uses the **Project FU** system in **Foundry Virtual Tabletop**. It is designed to help Game Masters run travel checks, handle rewards, and craft custom items more quickly during play. The intention is to provide game masters and players with tools that are fast to access and configurable. Reducing repetitive setup, speed up common GM tasks, and provide a smoother experience for both solo prep and live table use.
 
 ---
 
-## Wiki Navigation
+## Navigation
 
 Use the pages below to learn more about each part of the module:
 
@@ -18,7 +16,7 @@ Use the pages below to learn more about each part of the module:
 
 ---
 
-## What the Module Includes
+## Modules
 
 Currently, as of version 2.0 - Lookfar includes three primary tools:
 

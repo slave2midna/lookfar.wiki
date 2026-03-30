@@ -44,14 +44,6 @@ In short:
 
 ---
 
-## Data Organization
-
-Lookfar now handles raw rule values the code needs in the `equipment.json` and `qualities.json`. Additional data added to the module, will be found here - and will not need to be localized.
-
-Our dataLoader.js now reads localized equipment names, qualities, keywords, and related generated data from `data/i18n/<lang>.json`. This is so translators are no longer expected to edit mechanic files that aren't hard-coded into the scripts themselves, and can focus strictly on visible text.
-
----
-
 ## NamePatterns
 
 `NamePatterns` are the templates used to build generated item names.

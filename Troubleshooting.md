@@ -11,11 +11,7 @@ For example:
 - If the **Reward Budget** is `100`
 - And the only checked item type is **Weapons**
 
-then no weapon may be eligible for generation at that budget, so the result will be **No Loot Generated**.
-
-### How to Fix It
-
-If you want to make sure loot can generate, try one of the following:
+then no weapon may be eligible for generation at that budget, so the result will be **No Loot Generated**. If you want to make sure loot can generate, try one of the following:
 
 - Increase the **Reward Budget**
 - Increase the **Party Level**

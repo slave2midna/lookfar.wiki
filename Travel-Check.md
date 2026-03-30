@@ -4,20 +4,6 @@ Players and GMs can find it in the **Project FU system toolbar** as one of Lookf
 
 ---
 
-## What Travel Check Does
-
-When you roll Travel Check, Lookfar:
-
-1. Rolls a die based on the selected **Threat Level**
-2. Optionally applies the **Well-Traveled** modifier if enabled ( Core Rules Pg. ?? )
-3. Checks the **Treasure Hunter** value ( Core Rules Pg. ?? )
-4. Determines the final outcome using either using the standard travel rules, or the variant travel rules as setup in settings.
-5. Builds a result using localized danger/discovery data, or your configured custom RollTables
-6. Shows the result dialog so the GM can **Keep** or **Reroll**
-7. Posts the final kept result to chat.
-
----
-
 ## Travel Check Options
 
 The Travel Check dialog includes several controls that affect the result.

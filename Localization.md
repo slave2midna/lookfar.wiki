@@ -73,7 +73,7 @@ Example:
 ```
 Equipment names are used when generating equipment item names using `{type}` which can be re-ordered using name patterns.
 
-## Quality Names and Descriptions
+## Quality Names
 
 Qualities are localized by **group** and **id**, and can use different displayed names depending on item type.
 
